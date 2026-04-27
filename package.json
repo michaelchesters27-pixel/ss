@@ -1,0 +1,13 @@
+{
+  "name": "trend-continuation-scanner-v2",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Background-running EUR/USD trend continuation scanner using H1 bias, M15 pullback into value, and M5 confirmation trigger.",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "luxon": "^3.5.0"
+  }
+}
